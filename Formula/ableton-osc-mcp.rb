@@ -5,21 +5,21 @@
 class AbletonOscMcp < Formula
   desc "MCP server for controlling Ableton Live via AbletonOSC"
   homepage "https://github.com/nozomi-koborinai/ableton-osc-mcp"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.7.0/ableton-osc-mcp-darwin-amd64"
-      sha256 "f666aa94ae529a81e23ab5c5a03091d8db5ce94b18f418b77b8134979db09dfc"
+      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.8.0/ableton-osc-mcp-darwin-amd64"
+      sha256 "10b09d41b23a7899ab7b849f5e2336d982ff1f41367b7f2f7043258a4557beff"
 
       define_method(:install) do
         bin.install Dir["ableton-osc-mcp*"].first => "ableton-osc-mcp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.7.0/ableton-osc-mcp-darwin-arm64"
-      sha256 "288fd5ab09d6e7478c77b32f4ae534066a1bd8113a00d69b1c4b4ac021a2568d"
+      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.8.0/ableton-osc-mcp-darwin-arm64"
+      sha256 "9fa44b870e0e9f0f93ddba8e795eda98b08a97aa298afb76c130ede2d29b93b4"
 
       define_method(:install) do
         bin.install Dir["ableton-osc-mcp*"].first => "ableton-osc-mcp"
@@ -29,15 +29,15 @@ class AbletonOscMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.7.0/ableton-osc-mcp-linux-amd64"
-      sha256 "bf16b15ce9560a6801bba73d949990de8c9142285af8c80148414a5007c6221b"
+      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.8.0/ableton-osc-mcp-linux-amd64"
+      sha256 "3602d0ee3ccdd9b53036805be984ad71564dd419d512c820814af16598df94e1"
       define_method(:install) do
         bin.install Dir["ableton-osc-mcp*"].first => "ableton-osc-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.7.0/ableton-osc-mcp-linux-arm64"
-      sha256 "9068bd6925b4af9415b90f12393d876c43baefabdb28c4bafc2285e9c0296a4e"
+      url "https://github.com/nozomi-koborinai/ableton-osc-mcp/releases/download/v0.8.0/ableton-osc-mcp-linux-arm64"
+      sha256 "6668e050d7af20e68a521fff59c76cb7465bd8deb02a320d4e9759772556be3f"
       define_method(:install) do
         bin.install Dir["ableton-osc-mcp*"].first => "ableton-osc-mcp"
       end
